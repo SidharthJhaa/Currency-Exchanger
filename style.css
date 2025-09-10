@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background : rgb(224, 16, 16);
+    background: webkit-linear-gradient(to right, red, yellow);
+    background: linear-gradient(to right, red, yellow);
+}
+.container{
+    display: fixed;
+    background-color: lightyellow;
+    padding : 30px 40px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.5);
+}
+.container h2{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 30px; 
+}
+.container input, select, button{
+    width: 100%;
+    padding: 5px 5px;
+    border: none;
+    border-color: lightyellow;
+    outline: none;
+    font-size: 15px;
+    border-radius: 10px;
+}
+.amount p{
+    font-size: 20px;
+    margin: 5px;
+    font-weight: 600;
+}
+.container input{
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid gray;
+}
+.dropdown{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.from p{
+    font-size: 20px;
+    margin: 0 40px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.To p{
+    font-size: 20px;
+    margin: 0 50px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.select-container img{
+   display: flex;
+   align-items: center;
+   margin-left: 30px;
+}
+.container button{
+    margin-top: 10px;
+    background-color: red;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+.container button:hover{
+    background-color: darkred;
+}
+.msg{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    color: green;
+}
+.select-container select:hover{
+    cursor: pointer;
+    border: 1px solid gray;
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
